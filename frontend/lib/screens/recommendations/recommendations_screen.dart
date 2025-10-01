@@ -86,10 +86,10 @@ class _RecommendationsScreenState extends State<RecommendationsScreen> {
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 40),
                 child: SliderTheme(
-                  data: SliderThemeData(
+                  data: const SliderThemeData(
                     trackHeight: 2,
                     thumbShape:
-                        const RoundSliderThumbShape(enabledThumbRadius: 8),
+                        RoundSliderThumbShape(enabledThumbRadius: 8),
                   ),
                   child: Slider(
                     value: _sliderValue,
